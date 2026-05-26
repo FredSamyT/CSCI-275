@@ -14,6 +14,16 @@ pnpm dev
 bun dev
 ```
 
+Running the Project Locally
+
+   1- Clone the repository:
+
+   2- Install dependencies:
+
+   3- Create a .env.local file and add required variables:
+
+   4- Start the development server:
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
